@@ -1,17 +1,18 @@
 ---
 layout: about
-title: about
+title: Professor Huang
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Professor · School of Mathematics and Statistics · Beijing Technology and Business University
+副教授，北京工商大学数学与统计学院
 
 profile:
   align: right
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+    <p>School of Mathematics and Statistics</p>
+    <p>Beijing Technology and Business University</p>
+    <p>Beijing, China</p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
@@ -27,8 +28,36 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+I am an **Professor** and currently serve as **Vice Dean** of the School of Mathematics and Statistics at **Beijing Technology and Business University (BTBU)**, Beijing, China.
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
+I received my Ph.D. in Mathematics from **Tsinghua University** in 2016. My academic work connects computational mathematics with computational geophysics, with an emphasis on numerical methods, seismic imaging, and scientific computing.
 
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+My research focuses on computational methods for seismic wave propagation and inversion, including seismic tomography, full waveform inversion, and imaging in complex anisotropic media. I am also interested in combining mathematical modeling, high-performance scientific computing, and artificial intelligence to address interdisciplinary problems.
+
+### Research interests
+
+- Computational geophysics and seismic imaging
+- Seismic tomography and full waveform inversion
+- Numerical modeling of seismic wave propagation
+- Anisotropic media and seismic imaging
+- Scientific computing and AI-assisted inversion
+- Mathematical methods for interdisciplinary research
+
+### Academic background
+
+- **Ph.D. in Mathematics**, Tsinghua University, 2016
+- **Visiting research experience**, University of Toronto, October 2013 – April 2014
+- **Earth Observatory of Singapore Fellow**, Nanyang Technological University, September 2017 – September 2018
+
+### Current academic and institutional roles
+
+At BTBU, my responsibilities include academic research, international cooperation, and discipline development. I participate in the development of statistics and mathematics disciplines, and in interdisciplinary initiatives connecting mathematics, data science, artificial intelligence, and applied research.
+
+### Selected links
+
+- [中文主页](/zh/)
+- [Research](/research/)
+- [Publications](/publications/)
+- [Teaching](/teaching/)
+- [Academic Service](/academic-service/)
+- [Curriculum Vitae](/cv/)
