@@ -3,7 +3,6 @@ layout: about
 title: Professor Huang
 permalink: /
 subtitle: Professor, School of Mathematics and Statistics · Beijing Technology and Business University
-副教授，北京工商大学数学与统计学院
 
 profile:
   align: right
