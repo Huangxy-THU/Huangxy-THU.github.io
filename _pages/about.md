@@ -2,12 +2,12 @@
 layout: about
 title: Professor Huang
 permalink: /
-subtitle: Professor, School of Mathematics and Statistics · Beijing Technology and Business University
-
+subtitle: Professor · School of Mathematics and Statistics · Beijing Technology and Business University
+subtitle: Professor · School of Mathematics and Statistics · Beijing Technology and Business University
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
+  image: huang.jpg
+  image_circular: true # crops the image to make it circular
   more_info: >
     <p>School of Mathematics and Statistics</p>
     <p>Beijing Technology and Business University</p>
@@ -47,6 +47,7 @@ My research focuses on computational methods for seismic wave propagation and in
 - **Ph.D. in Mathematics**, Tsinghua University, 2016
 - **Visiting research experience**, University of Toronto, October 2013 – April 2014
 - **Earth Observatory of Singapore Fellow**, Nanyang Technological University, September 2017 – September 2018
+- **Visiting Scholar, School of Mathematics and Physics Sciences**, Nanyang Technological University, March 2025 – September 2025
 
 ### Current academic and institutional roles
 
